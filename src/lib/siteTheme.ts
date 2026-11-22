@@ -58,7 +58,7 @@ export const siteTheme: SiteTheme = {
   },
   buttonClassName: "bg-gold text-darkNavy",
   taglineColor: "#006059",
-  highlightPillClassName: "bg-[#5a9376] text-white",
+  highlightPillClassName: "bg-[#3a6e54] text-white",
   cards: seafoamGradientCards,
   aboutBackgroundColor: "var(--cream)",
   aboutNoTopPadding: true,

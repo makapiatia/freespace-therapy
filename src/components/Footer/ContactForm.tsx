@@ -8,6 +8,7 @@ const inputClasses = classNames(
   "w-full rounded-lg border border-cream/30 bg-cream px-4 py-2.5",
   "font-work-sans text-sm text-darkTeal placeholder:text-darkTeal/40",
   "outline-none transition-colors focus:border-(--footer-accent)",
+  "focus-visible:ring-2 focus-visible:ring-(--footer-accent)",
 );
 
 const FORMSUBMIT_ENDPOINT =
@@ -73,6 +74,7 @@ export default function ContactForm({
   if (submitted) {
     return (
       <div
+        role="status"
         className={classNames(
           "rounded-2xl border border-cream/15",
           "bg-cream/5 p-8 text-center",
@@ -120,6 +122,7 @@ export default function ContactForm({
           name="name"
           type="text"
           required
+          autoComplete="name"
           placeholder={fields.namePlaceholder}
           className={inputClasses}
         />
@@ -137,6 +140,7 @@ export default function ContactForm({
           name="email"
           type="email"
           required
+          autoComplete="email"
           placeholder={fields.emailPlaceholder}
           className={inputClasses}
         />
@@ -153,6 +157,7 @@ export default function ContactForm({
           id="phone"
           name="phone"
           type="tel"
+          autoComplete="tel"
           placeholder={fields.phonePlaceholder}
           className={inputClasses}
         />
@@ -176,7 +181,7 @@ export default function ContactForm({
       </div>
 
       {error && (
-        <p className="font-work-sans text-sm text-red-300">
+        <p role="alert" className="font-work-sans text-sm text-red-300">
           Something went wrong sending your message. Please try again, or
           reach out by phone or email instead.
         </p>

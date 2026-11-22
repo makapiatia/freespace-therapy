@@ -5,7 +5,7 @@ import { ADDRESS, ADDRESS_MAP_URL } from "@/lib/site";
 import ContactIcon from "./ContactIcon";
 
 const LINK_CLASS_NAME =
-  "inline-flex max-w-full items-center gap-2 py-0.5 hover:text-(--footer-accent)";
+  "inline-flex min-h-6 max-w-full items-center gap-2 py-0.5 hover:text-(--footer-accent)";
 
 export default function Contact({
   header,
@@ -50,6 +50,7 @@ export default function Contact({
               >
                 <ContactIcon href={ADDRESS_MAP_URL} />
                 {ADDRESS}
+                <span className="sr-only"> (opens in a new tab)</span>
               </a>
               <br />
               <a href="tel:+18622292270" className={LINK_CLASS_NAME}>

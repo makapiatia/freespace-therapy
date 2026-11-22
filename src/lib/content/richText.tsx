@@ -41,6 +41,7 @@ function linkText(
         >
           {icon?.(links[part])}
           {part}
+          <span className="sr-only"> (opens in a new tab)</span>
         </a>
       ) : (
         splitLines(part, `${i}-`)

@@ -88,19 +88,21 @@ export default function HomePage() {
           : undefined
       }
     >
-      <div className="flex min-h-dvh flex-col md:block md:min-h-0">
-        <Hero
-          logoUrl={logoUrl}
-          buttonClassName={theme.buttonClassName}
-          taglineColor={theme.taglineColor}
+      <main className="flex flex-col">
+        <div className="flex min-h-dvh flex-col md:block md:min-h-0">
+          <Hero
+            logoUrl={logoUrl}
+            buttonClassName={theme.buttonClassName}
+            taglineColor={theme.taglineColor}
+          />
+          <Quote theme={theme.quote} />
+        </div>
+        <Services theme={theme} />
+        <About
+          backgroundColor={theme.aboutBackgroundColor}
+          noTopPadding={theme.aboutNoTopPadding}
         />
-        <Quote theme={theme.quote} />
-      </div>
-      <Services theme={theme} />
-      <About
-        backgroundColor={theme.aboutBackgroundColor}
-        noTopPadding={theme.aboutNoTopPadding}
-      />
+      </main>
       <SiteFooterSection
         footerPromise={footerPromise}
         logoUrl={logoUrl}

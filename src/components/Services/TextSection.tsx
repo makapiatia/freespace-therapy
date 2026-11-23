@@ -100,7 +100,7 @@ export default function TextSection({
     <div className="bg-cream py-10 md:py-12">
       <div
         className={classNames(
-          "grid gap-6 px-8",
+          "mx-auto grid max-w-400 gap-6 px-8",
           cards.length === 2 &&
             "md:grid-cols-(--text-cols) md:gap-10 lg:grid-cols-(--text-cols-min)",
           cards.length === 3 && "xl:grid-cols-(--text-cols-min)",

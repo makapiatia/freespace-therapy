@@ -115,6 +115,8 @@ How content becomes the page:
   - A seafoam gradient for the text cards and a deep merlot (#4a1e28) for the quote and footer, set in
     `siteTheme.ts`.
 - **Fonts:** `font-diamond`, `font-aileron`, `font-aileron-semibold` and `font-work-sans`.
+- **Page width:** section backgrounds run the full width of the screen while content stays capped, at 1600px for the
+  text cards and narrower elsewhere. The footer row lines up with the contact section above it.
 - **Breakpoints:**
   - `md:` and `hero:` (768px) for desktop. Below 768px the hero switches to its own mobile layout.
   - A few `max-[390px]:` and `max-[396px]:` tweaks keep the footer and contact links on one line on small phones.

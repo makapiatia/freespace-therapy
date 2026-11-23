@@ -48,7 +48,7 @@ export default async function About({
             fill
             sizes="144px"
             style={{ objectPosition: content?.objectPosition ?? "50% 50%" }}
-            className="-rotate-4 object-cover"
+            className="-rotate-4 scale-104 object-cover"
           />
         </span>
 

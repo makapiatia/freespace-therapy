@@ -6,7 +6,7 @@ import type { ContactFormContent } from "@/lib/content/footer";
 
 const inputClasses = classNames(
   "w-full rounded-lg border border-cream/30 bg-cream px-4 py-2.5",
-  "font-work-sans text-sm text-darkTeal placeholder:text-darkTeal/40",
+  "font-work-sans text-sm text-darkTeal placeholder:text-darkTeal/65",
   "outline-none transition-colors focus:border-(--footer-accent)",
   "focus-visible:ring-2 focus-visible:ring-(--footer-accent)",
 );

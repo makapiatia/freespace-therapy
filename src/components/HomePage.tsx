@@ -64,7 +64,7 @@ async function SiteFooterSection({
           <ContactForm form={footer?.form ?? undefined} />
         </div>
       </div>
-      <div>
+      <div className="mx-auto max-w-5xl">
         <SiteFooter
           copyrightText={footer?.copyrightText}
           logoUrl={logoUrl ?? footer?.logoUrl}

@@ -41,7 +41,7 @@ Built into Next.js and also used:
 - **`next/image`** serves responsive, optimized images, including the photos hosted on Contentful's image CDN.
 - **Metadata files** in `src/app` (`icon.png`, `apple-icon.png`, `opengraph-image.png` and its `.alt.txt`,
   `robots.ts` and `sitemap.ts`) give the site its icons, its link preview and its search engine files.
-- **[FormSubmit](https://formsubmit.co)** delivers contact form messages by email, so the site needs no backend.
+- **[Web3Forms](https://web3forms.com)** delivers contact form messages by email, so the site needs no backend.
 
 ---
 

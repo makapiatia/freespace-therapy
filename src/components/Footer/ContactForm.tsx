@@ -11,8 +11,8 @@ const inputClasses = classNames(
   "focus-visible:ring-2 focus-visible:ring-(--footer-accent)",
 );
 
-const FORMSUBMIT_ENDPOINT =
-  "https://formsubmit.co/ajax/megan@freespace-therapy.com";
+const WEB3FORMS_ENDPOINT = "https://api.web3forms.com/submit";
+const WEB3FORMS_ACCESS_KEY = "74529173-ed33-444e-9a11-278a21dff96f";
 
 export default function ContactForm({
   form,
@@ -47,19 +47,20 @@ export default function ContactForm({
     const submittedName = formData.get("name");
     if (typeof submittedName === "string" && submittedName.trim()) {
       formData.set(
-        "_subject",
+        "subject",
         `New message from ${submittedName.trim()} — Free Space submission`,
       );
     }
 
     try {
-      const response = await fetch(FORMSUBMIT_ENDPOINT, {
+      const response = await fetch(WEB3FORMS_ENDPOINT, {
         method: "POST",
         body: formData,
         headers: { Accept: "application/json" },
       });
+      const result = await response.json().catch(() => null);
 
-      if (response.ok) {
+      if (response.ok && result?.success) {
         setSubmitted(true);
       } else {
         setError(true);
@@ -95,15 +96,16 @@ export default function ContactForm({
       onSubmit={handleSubmit}
       className="flex w-full flex-col gap-4"
     >
+      <input type="hidden" name="access_key" value={WEB3FORMS_ACCESS_KEY} />
       <input
         type="hidden"
-        name="_subject"
+        name="subject"
         value="New Free Space submission"
       />
-      <input type="hidden" name="_captcha" value="false" />
+      <input type="hidden" name="from_name" value="Free Space website" />
       <input
-        type="text"
-        name="_honey"
+        type="checkbox"
+        name="botcheck"
         tabIndex={-1}
         autoComplete="off"
         className="hidden"
